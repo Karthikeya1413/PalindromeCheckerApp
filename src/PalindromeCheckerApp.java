@@ -1,5 +1,7 @@
 public class PalindromeCheckerApp {
-   public static void main() {
-        System.out.println("Hello Palindrome");
+   public static void main(String [] args) {
+       System.out.println("Welcome to the palindrome checker management System");
+       System.out.println("Version : 1.0");
+       System.out.println("System initialized successfully");
     }
 }
